@@ -9,7 +9,7 @@ from booking.models import Equipment, Reservation
 
 
 class ReservationAPITests(TestCase):
-    """Шаг 7 и самостоятельное задание 4: проверки REST API."""
+    """проверки rest api"""
 
     def setUp(self):
         User = get_user_model()
@@ -30,8 +30,7 @@ class ReservationAPITests(TestCase):
         self.assertEqual(response.json(), [])
 
     def test_unauthenticated_request_is_rejected_with_403(self):
-        # По умолчанию в DRF первым классом стоит SessionAuthentication,
-        # не выставляющий заголовок WWW-Authenticate, поэтому возвращается 403 Forbidden.
+        # по умолчанию в DRF первым классом стоит SessionAuthentication, не выставляющий заголовок WWW-Authenticate, поэтому возвращается 403 Forbidden.
         response = self.client.get(reverse("reservation_api"))
         self.assertEqual(response.status_code, 403)
         data = response.json()

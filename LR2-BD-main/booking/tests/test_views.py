@@ -9,7 +9,7 @@ from booking.models import Equipment, Reservation
 
 
 class BookingAccessTests(TestCase):
-    """Шаг 5: проверка пользовательских представлений и разграничения доступа."""
+    """проверка пользовательских представлений и разграничения доступа."""
 
     def setUp(self):
         User = get_user_model()
@@ -63,7 +63,7 @@ class BookingAccessTests(TestCase):
 
 
 class ReservationCancelTests(TestCase):
-    """Самостоятельное задание 1: проверка отмены бронирования."""
+    """самостоятельное задание 1: проверка отмены бронирования."""
 
     def setUp(self):
         User = get_user_model()
@@ -129,7 +129,7 @@ class ReservationCancelTests(TestCase):
 
 
 class ReservationFilterIsolationTests(TestCase):
-    """Самостоятельное задание 2: проверка фильтрации и изоляции данных."""
+    """самостоятельное задание 2: проверка фильтрации и изоляции данных."""
 
     def setUp(self):
         User = get_user_model()
@@ -213,7 +213,7 @@ class ReservationFilterIsolationTests(TestCase):
 
 
 class ReservationNegativeHttpTests(TestCase):
-    """Самостоятельное задание 3: негативные проверки HTTP и бизнес-валидации."""
+    """самостоятельное задание 3: негативные проверки HTTP и бизнес-валидации."""
 
     def setUp(self):
         User = get_user_model()
